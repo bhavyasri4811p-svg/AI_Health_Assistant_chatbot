@@ -16,7 +16,7 @@ st.set_page_config(
     page_icon="👩‍⚕️"
 )
 
-st.title("👩‍⚕️ Health Assistant")
+st.title("👩‍⚕️ Health Assistant Chatbot")
 st.caption("Ask general health-related questions.") #Description message
 
 
